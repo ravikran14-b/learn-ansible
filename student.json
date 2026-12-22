@@ -1,0 +1,25 @@
+{
+    "firstName": "Sivakumar Reddy", # comma is important
+    "LastName": "M",
+    "dob": "10-01-01",
+    "addresses": [
+        {  
+            "type": "permanent",   
+            "doorNo": "1-566",
+            "streetName": "Gandi Nagar",
+            "city": "Hyderabad"   # ending lo comma avsrm ledu
+        },
+        {  
+            "type": "permanent",            
+            "doorNo": "1-566",
+            "streetName": "Gandi Nagar",
+            "city": "Hyderabad"
+        }    
+
+    ]
+
+
+}
+
+## {1st bracket is one list} 
+## {2nd bracket is 2nd list} addresses
