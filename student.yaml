@@ -1,0 +1,37 @@
+# LIST starts here
+- first_name: "Sivakumar Reddy"   # Key-value pair
+  lastName: "M"                   # Key-value pair
+  dob: "01-01-10"                 # Key-value pair
+
+  addresses:                      # Key whose value is a LIST
+
+    - type: permanent             # First object in list
+      doorNo: 1-566
+      streetName: Gandhi Nagar
+      city: Hyderabad
+
+    - type: permanent             # Second object in list
+      doorNo: 1-566
+      streetName: Gandhi Nagar
+      city: Hyderabad
+
+  skills:                         # Key whose value is a DICTIONARY
+    OS: Linux                     # Key-value pair
+    IDE: VsCode                   # Key-value pair
+    CM: ansible                   # Key-value pair
+
+- first_name: "Sivakumar Reddy"
+  lastName: "M"
+  dob: 01-01-10
+  
+  addresses:
+  - type: permanent
+    doorNo: 1-566
+    streetName: Gandhi Nagar
+    city: Hyderabad
+    
+  - type: permanent
+    doorNo: 1-566
+    streetName: Gandhi Nagar
+    city: Hyderabad
+    
