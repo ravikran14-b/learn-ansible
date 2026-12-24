@@ -1,6 +1,6 @@
 - name: demo debug
   hosts: local
-  connections: local
+  connection: local
   tasks:
   - name: print hello world
     ansible.builtin.debug:
