@@ -2,14 +2,15 @@
   hosts: local
   connection: local
   vars:
-    property: "100acres"
+    property: 100 acres                         #same variables task level variable
   tasks:
   - name: print the vars
     debug:
-      msg: "Hi, I got {{ property }} from my father"
-
+     msg: "Hi, I got {{ property }} from my father."
+  
   - name: print the vars again
     vars:
-      property: "100acres"
+     property: 100 acres
     debug:
-      msg: "Hi, I got {{ property }} from my father"
+     msg: "Hi, I got {{ property }} from my father."
+    
