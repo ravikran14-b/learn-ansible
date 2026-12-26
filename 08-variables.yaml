@@ -9,7 +9,7 @@
     private: false           # false will not hide the username... true will hide the username
 
   - name: password
-    prompt: Please enter your username
+    prompt: Please enter your password
     private: false
 
   tasks:
