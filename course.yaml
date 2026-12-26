@@ -1,5 +1,5 @@
 # separate file for variables.... if you cant add more vars in a playbook
 
-course: ansible
-trainer: Ravi Kiran
-duration: 10 hrs
+course: ansible from task
+# trainer: Ravi Kiran
+# duration: 10 hrs

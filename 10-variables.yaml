@@ -1,0 +1,7 @@
+- name: print greeting
+  hosts: local
+  connection: local
+  tasks:
+  - name: print greeting
+    debug:
+      msg: "Hello {{ person_name }}"  # person name is not defined so we will give in the command line ex: -e person_name=Ravi
