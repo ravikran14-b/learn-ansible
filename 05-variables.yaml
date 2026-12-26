@@ -1,6 +1,6 @@
 - name: demo on variables
   hosts: local
-  connections: local
+  connection: local
   vars:
     course: ansible
     trainer: Ravi Kiran B
