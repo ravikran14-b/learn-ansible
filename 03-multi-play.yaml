@@ -1,0 +1,25 @@
+#This will print msg for multiple tasks \ plays
+
+- name: PLAY-1
+  hosts: local
+  connection: local
+  tasks:
+  - name: print play1 and task1
+    debug:
+     msg: PLAY-1 and TASK-1
+  
+  - name: print play1 and task2
+    debug:
+     msg: PLAY-1 and TASK-2
+
+- name: PLAY-2
+  hosts: local
+  connection: local
+  tasks:
+  - name: print play2 and task1
+    debug:
+     msg: PLAY-2 and TASK-1
+  
+  - name: print play2 and task2
+    debug:
+     msg: PLAY-2 and TASK-2
