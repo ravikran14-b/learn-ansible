@@ -1,0 +1,18 @@
+# secrets \ prompting
+
+- name: variables from prompt
+  hosts: local
+  connection: local
+  vars_prompt:
+  - name: username
+    prompt: Please enter your username
+    private: false           # false will not hide the username... true will hide the username
+
+  - name: password
+    prompt: Please enter your username
+    private: false
+
+  tasks:
+  - name: print the confidential information
+    debug:
+     msg: "username is: {{ username}}, password is {{ password }}"
