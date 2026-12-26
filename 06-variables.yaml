@@ -8,10 +8,9 @@
     debug:
      msg: "Hi, I got {{ property }} from my father.
   
-  - name: print the vars
+  - name: print the vars again
     vars:
-     property: 10 acres
-    
+     property: 100 acres
     debug:
      msg: "Hi, I got {{ property }} from my father.
     
