@@ -10,6 +10,6 @@
 
   - name: print the vars again
     vars:
-      property: "10acres"
+      property: "100acres"
     debug:
       msg: "Hi, I got {{ property }} from my father"
