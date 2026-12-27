@@ -12,4 +12,4 @@
   - name: is odd
     debug:
      msg: " Given number: {{ given_number }} is even"
-    when: number is odd
+    when: given_number is odd
