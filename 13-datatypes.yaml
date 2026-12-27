@@ -15,7 +15,7 @@
     months: 4
   
   exact_duration_in_months: 4.5
-tasks:
+  tasks:
 - name: print info and types
   debug:
    msg: |
