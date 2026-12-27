@@ -7,7 +7,7 @@
   - name: is even
     debug:
      msg: " Given number: {{ given_number }} is even"
-    when: number is even
+    when: given_number is even
 
   - name: is odd
     debug:
