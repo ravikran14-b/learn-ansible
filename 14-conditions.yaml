@@ -8,3 +8,8 @@
     debug:
      msg: " Given number: {{ given_number }} is even"
     when: number is even
+
+  - name: is odd
+    debug:
+     msg: " Given number: {{ given_number }} is even"
+    when: number is odd
