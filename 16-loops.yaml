@@ -1,0 +1,13 @@
+- name: demo on loops
+  hosts: local
+  connection: local
+  tasks:
+  - name: print names
+    debug:
+     msg: " Hi {{ item }}"  #item is a reserved key word ( like special variable )
+    loop:
+    - john
+    - ram
+    - raheem
+
+    # one by one name it will print
