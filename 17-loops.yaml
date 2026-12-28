@@ -1,5 +1,5 @@
 - name: install multiple packages
-  host: local
+  hosts: local
   connection: local
   become: yes
   vars:
