@@ -1,0 +1,19 @@
+# install and uninstall apps
+
+- name: install multiple packages
+  hosts: local
+  connection: local
+  become: yes
+  vars:
+   packages:
+   - { name: 'nginx', state: 'absent' }
+   - { name: 'mysql', state: 'present' }
+   - { name: 'git', state: 'present' }
+   - { name: 'net-tools', state: 'presemt' }
+  
+  tasks:
+  - name: install packages
+    package:
+     name: "{{ item.name }}"
+     state: "{{ item.state }}"
+    loop: "{{ packages }}"   # packages is variable thats why we kept in brackets
