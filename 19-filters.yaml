@@ -17,8 +17,8 @@
   - name: convert string to list
     debug:
      msg: " Topics are: {{ topics | split(',') }} "
-  
-  - name: convert list to string # 3 separate names ni joint cheyali
+  # 3 separate names ni joint cheyali
+  - name: convert list to string 
     debug:
      msg: "Full name: {{ name | join(' ')}}"
   
