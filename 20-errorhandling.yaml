@@ -6,5 +6,5 @@
   become: yes
   tasks:
   - name: check roboshop user exist or not
-    command: Id roboshop #Linux command, when there is no module exists
-    
+    command: id roboshop #Linux command, when there is no module exists
+
