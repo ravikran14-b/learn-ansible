@@ -1,0 +1,10 @@
+# create user
+
+- name: create user
+  hosts: local
+  connection: local
+  become: yes
+  tasks:
+  - name: check roboshop user exist or not
+    command: Id roboshop #Linux command, when there is no module exists
+    
