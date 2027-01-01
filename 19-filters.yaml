@@ -20,7 +20,7 @@
   # 3 separate names ni joint cheyali
   - name: convert list to string 
     debug:
-     msg: "Full name: {{ name | join(' ')}}"
+     msg: "Full name: {{ names | join(' ')}}"
   
   - name: convert to lower case
     debug:
