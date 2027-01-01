@@ -3,7 +3,7 @@
   connection: local
   vars: 
    topics: "Linux, Shell, Ansible, Terraform, Docker"
-   name:
+   names:
    - Bommali
    - Ravi
    - Kiran
