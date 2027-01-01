@@ -28,4 +28,4 @@
 
   - name: convert to upper case
     debug:
-     msg: "Age: {{ Age | Upper }}"
+     msg: "Age: {{ Age | capitalize }}"
