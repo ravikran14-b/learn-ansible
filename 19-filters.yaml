@@ -13,7 +13,7 @@
      msg: Hi "{{ person_name | default('Ravi') }}"
   - name: convert string to list
     debug:
-     msg: " Topics are: {{ topics | split(',') trim }} "
+     msg: " Topics are: {{ topics | split(',') }} "
   
   - name: convert list to string # 3 separate names ni joint cheyali
     debug:
