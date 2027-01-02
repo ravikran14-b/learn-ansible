@@ -1,4 +1,5 @@
 # creating user if module exists
+# If you use ansible module you will get idempotency
 
 - name: create system user
   hosts: local

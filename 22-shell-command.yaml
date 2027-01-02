@@ -1,0 +1,11 @@
+- name: shell vs command
+  hosts: local
+  connection: local
+  tasks:
+  - name: test the command module
+    command: cat /etc/passwd | grep ec2-user
+    register: ec2_user_output # output of above cmd will sit in this variable.
+  
+  - name: print the output
+    debug:
+     msg: "{{ ec2_user_output }}"
